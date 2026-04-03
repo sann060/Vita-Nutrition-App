@@ -1,0 +1,9 @@
+{
+  "name": "vita-functions",
+  "version": "1.0.0",
+  "description": "VITA OTP Email Service",
+  "type": "module",
+  "dependencies": {
+    "@sendgrid/mail": "^8.1.0"
+  }
+}
